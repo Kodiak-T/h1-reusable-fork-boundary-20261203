@@ -1,0 +1,10 @@
+name: H1 fork caller baseline
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo H1_BASELINE_ONLY
